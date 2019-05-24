@@ -1,0 +1,28 @@
+http / s: HyperText transfer protocol. Den huvudsakliga och mest använda metoden för dataöverföring på webben (www) Huvudsyftet med dess konstruktion var att hitta ett sätt att publicera och ta emot HTML-sidor.
+
+tcp/ip: Är en förkortning för Transmission control protocol. Är ett av kärnprotokolen i internet.Det ger pålitlig, felfri överföring av en byteström mellan två värdar som kommunicerar med varandra via ett IP-aktiverat nätverk. De flesta stora internetapplikationer som webb, e-post och filöverföring är beroende av protokollet för transportkontroll.
+
+ipv4: (Internet Protocol version 4 IPv4). Är den fjärde versionen av Internetprotokollet. Det är ett av de grundläggande protokollen på vilka data utbytessystem baserades på Internet-nätverk 1983. Trots lanseringen av övergången till den sjätte versionen täcker den fortfarande viktiga informationsöverföring operationer.
+
+ipv6: (Internet Protocol Version 6). Och utvecklingen av Internet Charter IV IP. Den här nya versionen (IPv6) kommer samtidigt med många tillägg, förbättringar och tillägg till funktionerna i IPv4 och dess funktioner, inklusive: Utvid adressrymden enormt: Version 6 använder 128 bitar för en adress (exempel: 2001: 1234: 5678: 9: 1: 2: 3: 4) medan den fjärde versionen använder endast 32 bitar (till exempel: 192.0.2.1). Denna förlängning tillåter alla datorer som är kompatibla idag i nätverket och alla datorer och andra elektroniska enheter som senare kan få unika adresser som inte delas av någon. Det gör det möjligt för dem att kommunicera med varandra och kommunicera direkt utan att tillgripa enheter som heter " Network Address Translation (NAT) är en av de enheter som kan dra nytta av den här utvidgningen i adressutrymme, mobiltelefoner, bilar, flygplan och fartyg kopplade till ett "Mobile IPv6" -nätverk.
+
+portar: Är en IP-adress som används i några av de mest populära nätverksprotokollen som TCP och UDP för att skilja olika tjänster eller program som körs på samma dator, vilket möjliggör en till-nätverkskommunikation för att tillhandahålla mer än en tjänst. Exempel på tjänster och relaterade försäljningsställen är:
+POP3 Post Office Protocol Nästa postkontor är nästa protokoll från Yahoo eller någon mail-server (körs på TCP 110)
+Enkel Mailing Protocol Smtp Mail du skickar från ditt mail till Hotmail eller något annat mail (fungerar på TCP 25)
+FTP-filöverföringsprotokoll (fungerar på TCP 20 och 21)
+
+udp: (User Datagram Protocol). Är en av de viktigaste medlemmarna i Internet Protocol Group. En uppsättning nätverksprotokoll som används för Internet. Applikationer kan använda användardata protokollet för att överföra meddelanden - ibland känd som dataenheten. Är andra enheter i ett IP-nätverk, utan att behöva göra initiala anslutningar för att upprätta kommunikationskanaler innan data börjar skickas. Detta protokoll kallas ibland Global Data Protocol.
+
+mysql: Är ett relations databashanteringssystem som stödjer hanteringen på SQL-språket. Detta namn heter enligt den ursprungliga dotter till Michael Widenius, vars namn är My. Gratis mjukvaruprojekt som kräver ett fullständigt databashanteringssystem används vanligtvis som MySQL. Dessa projekt inkluderar till exempel WordPress, PHP, PHP, Drupal och någon annan LAMP-baserad programvara. MySQL används också i vissa webb intensiva produkter som Wikipedia, Google Search och facebook. 
+
+SQL: (Structured Query Language). Är ett icke-procedurellt språk, vilket skiljer sig från de vanliga programmeringsspråk som C eller Java, eftersom icke-procedurella språk är specialiserade språk. SQL är därför ett språk för hantering och kontroll av sammankopplade databaser genom att hantera datastrukturer, utföra datainmatning, radera, sortera, söka, filtrera, redigera och så vidare.
+
+ssh: (The secure shell). Är ett säkert kommunikationsprotokoll för information, fjärrskal eller andra kommandon och tjänster mellan två datorer anslutna till ett nätverk som ansluter dem via en säker kanal via ett osäkert nätverk baserat på servern / klient modellen. Den bästa applikationen för Compact är att komma åt Shell-kontona i Unix-liknande operativsystem. Detta protokoll är utformat som ett alternativ till nätet och andra protokoll för det osäkra fjärr skyddshöljet, som skickar information, särskilt lösenord, som vanlig text, vilket gör den sårbar mot invändningar och detektering med hjälp av paket analys.
+
+wifi: Där Wi är en genväg till Wireless och Fi är ett meningslöst klipp tillagt harmoni med Hi-Fi. En term som används för att definiera vilken trådlös teknik som helst i IEEE 802.11-standarden, använder den teknik som de flesta trådlösa nätverk baserar sig idag på radiovågor för att utbyta information i stället för ledningar och kablar.
+
+säkerhetstyper: 
+
+ftp: (File Transfer Protocol). Och ett system som vanligtvis används för att dela filer på vilket nätverk som helst som stöder övervaknings kontrollsystemet / IP-systemet (till exempel Internet eller intranät). Det finns två datorer i FTP-transporten: servern och klienten. Hämtnings Servern lyssnar på nätverket för förfrågningar från andra datorer.
+
+telnet: Är ett protokoll och en applikation som används för att logga in på en dator som använder ett avlägset TCP / IP-protokoll. Applikationen tillåter användaren att ge kommandon på fjärrdatorn som om användaren är inloggad lokalt. Applikationen använder mestadels ett icke-grafiskt textgränssnitt, och det finns några webbplatser som erbjuder gratis telnet-program.
